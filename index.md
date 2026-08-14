@@ -10,9 +10,9 @@ series: Trinitatiszeit 2024
 summary: "So viele Fragen! So viel, wo wir die Welt nicht verstehen! Wo finden wir Orientierung? Wer gibt uns antworten? Es gibt eine Botschaft, die das Leben in Freude verwandelt: die Gute Nachricht von Jesus. In der Taufe haben wir sie gehört. Immer wieder können wir sie uns als Mutmacher gegenseitig weitersagen."
 source: pfarrplaner
 source_id: "87@planer.pfarr.tools"
-cover: cover.
+cover: freudenbotin.jpg
 cover_alt: "Titelbild zur Predigt \"Freudenbot:in\"."
-audio: audio.mp3
+audio: freudenbotin.mp3
 audio_duration: "11:28"
 legacy_id: 449
 events:
